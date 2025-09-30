@@ -12,9 +12,10 @@ A simple Flutter app to play the classic Tic-Tac-Toe (X and O) game.
 
 ## 📸 Screenshots
 
-![screenshot](D:\applications\xoApp\xoapp\screenshots\sc1.png)
-D:\applications\xoApp\xoapp\screenshots\sc2.png
-D:\applications\xoApp\xoapp\screenshots\sc3.png
+![screenshot](screenshots/sc1.png)
+(![alt text](screenshots/sc2.png))
+(![alt text](screenshots/sc3.png))
+
 ## 🚀 How to Run
 
 1. Clone this repository
