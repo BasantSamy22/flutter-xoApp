@@ -1,16 +1,53 @@
-# xoapp
+# XO Game App
 
-A new Flutter project.
+A simple Flutter app to play the classic Tic-Tac-Toe (X and O) game.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+* Two-player mode (play with a friend on the same device)
+* Simple and interactive UI
+* Detects winner or draw
+* Option to reset and start a new game
+* Works smoothly on Android & iOS
 
-A few resources to get you started if this is your first Flutter project:
+## 📸 Screenshots
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+![screenshot](D:\applications\xoApp\xoapp\screenshots\sc1.png)
+D:\applications\xoApp\xoapp\screenshots\sc2.png
+D:\applications\xoApp\xoapp\screenshots\sc3.png
+## 🚀 How to Run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone this repository
+
+   ```bash
+   git clone https://github.com/your-username/xo-app.git
+   ```
+2. Navigate into the project folder
+
+   ```bash
+   cd xo-app
+   ```
+3. Get the dependencies
+
+   ```bash
+   flutter pub get
+   ```
+4. Run the app
+
+   ```bash
+   flutter run
+   ```
+
+## 📱 Platforms Supported
+
+* Android
+* iOS
+
+## 🛠️ Tech Used
+
+* Flutter (Dart)
+* Material Design
+
+---
+
+Made with 🎮 using Flutter
